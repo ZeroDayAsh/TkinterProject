@@ -1,0 +1,21 @@
+		 Welcome to Mini Mall
+
+ Bill Number: 8310
+ Customer Name: 
+ Mobile Number: 
+ Customer Email: 
+================================================
+ Products			Qty		Price
+================================================
+ Levis			1		5000
+ Mufti			1		7000
+ Spykar			1		8000
+ Polo			1		1500
+ Roadster			1		1800
+ Jack&Jones			1		1700
+
+================================================
+ Sub Amount:			Rs. 25000.00
+ Tax Amount:			Rs. 233.00
+ Total Amount:			Rs. 25233.00
+================================================
