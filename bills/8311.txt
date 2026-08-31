@@ -1,0 +1,19 @@
+		 Welcome to Mini Mall
+ Bill Number:8311
+ Customer Name:Ashfaque Arshad
+ Mobile Number:9123836639
+ Customer Email:ashfaque.arshad008a@gmail.com
+================================================
+ Products		Qty		Price
+================================================
+ Mufti		1		7000
+ Spykar		1		8000
+ Peter England		1		2100
+ Park Avenue		1		1740
+ Iphone17		1		1740
+
+================================================
+ Sub Amount:			Rs.25580.00
+ Tax Amount:			Rs.238.40
+ Total Amount:			Rs.25818.40
+================================================
